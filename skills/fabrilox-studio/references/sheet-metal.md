@@ -4,10 +4,11 @@ Build sheet parts with the sheet metal tools, in the Model workspace. A part ext
 
 1. **Decide the sheet first**: thickness, inside bend radius, and the K-factor. Ask for the K-factor if the workshop has one; otherwise say which you used.
 2. **The base.** Draw the flat's outline with `add_sketch`, then `sheet_base`. A closed outline makes a plate; an open line of straight lines makes a bent strip.
+   The answers give the ids the next calls need: `data.sketchId` from `add_sketch`, `data.featureId` from `sheet_base`. Unless you say otherwise, the outline you draw and a flange's length are outside sizes.
 3. **Flanges** with `sheet_flange`: name the edge by a point on it, in the base sketch's u and v, away from the corners.
 
 ```js
-await fabrilox.call("sheet_flange", { edge: { of: "<the base's id>", at: { u: 60, v: 0 } }, length: 25, angle: 90 });
+await fabrilox.call("sheet_flange", { edge: { of: "<featureId from the base's answer>", at: { u: 60, v: 0 } }, length: 25, angle: 90 });
 ```
 
    The same tool makes hems, jogs, sketched bends and broken corners through `form`.

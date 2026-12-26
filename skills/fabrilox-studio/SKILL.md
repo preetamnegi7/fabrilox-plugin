@@ -72,7 +72,7 @@ Then read `window.myJob` with the pictures left out. While it is empty, the call
 
 ## 4. How to work
 
-1. **Look first.** `describe_document` lists what is open. If there is work in it, it is the person's: change it only as asked, and use `new_part` only when they want a new part. Give a new design a name from the request ("Mounting plate") with `name_design`, if the page has it; a design that has a name keeps it.
+1. **Look first.** `describe_document` lists what is open. If there is work in it, it is the person's: change it only as asked, and use `new_part` only when they want a new part. Give a new design a name from the request ("Mounting plate") with `rename_part` or `name_design`, whichever the page has; a design that has a name keeps it.
 2. **Write the requirement as numbers before you build**: overall size, thickness, each hole's diameter and place, material, what must fit what. Ask about a missing number that would change the part. Choose the small ones yourself, and say which you chose.
 3. **Work out what to expect**: the size of the box and the volume.
 4. **Build in few calls.** One change is one undo step for the person. For more than a few features, for repeats, and for lofts, patterns and mirrors, use `run_script` once. To change a size, use `edit_feature` on the feature that holds it; never build the part again beside the old one.

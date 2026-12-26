@@ -16,6 +16,7 @@ Open Fabrilox Studio in the browser Claude uses, sign in if you want Design, and
 
 - "In Fabrilox, make a mounting plate 80 × 50 × 8 mm with four holes for M6 bolts, 64 × 34 mm apart, and round the corners. Check the sizes."
 - "Make the open part 12 mm thick instead of 10, and tell me what else changed."
+- "Make a second plate that bolts onto this one with M6 screws, put them together in an assembly, check for clashes, and make a drawing of each part."
 - "Is this assembly done right? Look for clashes and loose parts."
 - "Make a drawing of this part and tell me what is missing on it."
 
@@ -25,7 +26,7 @@ Claude runs small pieces of JavaScript in the Fabrilox page to call the page's t
 
 ## What this plugin contains, and what it sends
 
-It contains text only: one skill with its reference pages. It runs no program, has no server and no hooks, and sends nothing anywhere.
+It contains one skill, written text with its reference pages, and an icon. It runs no program, has no server and no hooks, and sends nothing anywhere.
 
 What happens in the browser is Fabrilox Studio itself:
 
@@ -53,4 +54,4 @@ More help: [Use Fabrilox with an AI agent](https://studio.fabrilox.com/docs/use-
 
 ## Licence
 
-The text of this plugin is under the MIT licence. Fabrilox Studio itself is not part of it and has its own [terms](https://studio.fabrilox.com/terms).
+The text of this plugin is under the MIT licence. The Fabrilox name and icon, and Fabrilox Studio itself, are not part of it. Studio has its own [terms](https://studio.fabrilox.com/terms).
