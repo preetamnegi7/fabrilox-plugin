@@ -3,12 +3,14 @@
   "displayName": "Fabrilox Studio",
   "version": "1.0.0",
   "description": "Teaches Claude to work in Fabrilox Studio, the CAD that runs in your browser: build and change parts, assemblies, motion and drawings with the page's own tools, and check them with measured numbers.",
+  "icon": "./assets/icon.png",
   "author": {
     "name": "Fabrilox",
     "email": "support@fabrilox.com",
     "url": "https://studio.fabrilox.com"
   },
   "homepage": "https://studio.fabrilox.com/docs/use-with-ai-agent",
+  "repository": "https://github.com/preetamnegi7/fabrilox-plugin",
   "license": "MIT",
   "keywords": ["cad", "3d", "parametric", "design", "assembly", "drawing", "sheet-metal", "3d-printing"],
   "documentationUrl": "https://studio.fabrilox.com/docs/use-with-ai-agent",

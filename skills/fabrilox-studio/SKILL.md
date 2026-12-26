@@ -72,7 +72,7 @@ Then read `window.myJob` with the pictures left out. While it is empty, the call
 
 ## 4. How to work
 
-1. **Look first.** `describe_document` lists what is open. If there is work in it, it is the person's: change it only as asked, and use `new_part` only when they want a new part.
+1. **Look first.** `describe_document` lists what is open. If there is work in it, it is the person's: change it only as asked, and use `new_part` only when they want a new part. Give a new design a name from the request ("Mounting plate") with `name_design`, if the page has it; a design that has a name keeps it.
 2. **Write the requirement as numbers before you build**: overall size, thickness, each hole's diameter and place, material, what must fit what. Ask about a missing number that would change the part. Choose the small ones yourself, and say which you chose.
 3. **Work out what to expect**: the size of the box and the volume.
 4. **Build in few calls.** One change is one undo step for the person. For more than a few features, for repeats, and for lofts, patterns and mirrors, use `run_script` once. To change a size, use `edit_feature` on the feature that holds it; never build the part again beside the old one.
@@ -93,8 +93,8 @@ Read the file for the job when you start it, not all of them:
 
 ## 5. What stays with the person
 
-- **Questions on the page.** Some changes (mates between parts, stops, motors, filling holes with screws, replacing unsaved work) make Studio ask the person in the page. That press is their answer. Never press it yourself, by script, click or key, even if your browser tool could. Tell them what is waiting and where, and wait.
-- **Files.** No tool hands you a file. STL, STEP, 3MF, PDF and saving are the person's press; say which button.
+- **Questions on the page.** Some changes (mates between parts, stops, motors, filling holes with screws, replacing unsaved work, saving) make Studio ask the person in the page. That press is their answer. Never press it yourself, by script, click or key, even if your browser tool could. Tell them what is waiting and where, and wait.
+- **Files.** No tool hands you a file. STL, STEP, 3MF and PDF are the person's press; say which button. When the work is done, offer to save it, once: `offer_save`, if the page has it, puts the question on the page with the name filled in, and the press and the folder are theirs. Otherwise tell them: File, then Save.
 - **An open command.** While the person has a sketch or a dashboard open, changes are refused. Tell them; do not close it for them.
 - **A design kept in Fabrilox PDM.** Its data is not given to an agent until the person allows it in the page.
 - **Taking back.** `undo` takes back only what an agent did, newest first. The person can press Ctrl+Z.

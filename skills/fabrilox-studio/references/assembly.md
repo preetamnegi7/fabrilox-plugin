@@ -37,6 +37,7 @@ If a part goes to the wrong side, take the mate back with `undo` and make it aga
 - `describe_document`: how many constraints are met, in conflict or floating. It does not look for clashes.
 - `check_assembly`: which parts overlap, by name and by how much, and which can still move. When it says that interference was not checked, say that; it is not "no clash".
 - `measure_assembly`: where each part stands. Compare it with where it should stand. Two parts can be free of clashes and still be in the wrong place.
+- Screws: count them against the holes, and look at each one in a picture. A screw that stands upside down, or beside its hole, clashes with nothing.
 
 ## Mend a clash
 
