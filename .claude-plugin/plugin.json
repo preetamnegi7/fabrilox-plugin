@@ -3,7 +3,7 @@
   "displayName": "Fabrilox Studio",
   "version": "1.0.0",
   "description": "Teaches Claude to work in Fabrilox Studio, the CAD that runs in your browser: build and change parts, assemblies, motion and drawings with the page's own tools, and check them with measured numbers.",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Fabrilox",
     "email": "support@fabrilox.com",
