@@ -38,7 +38,7 @@ Expected: a box of 80 × 50 × 8, and a volume a little under 80 × 50 × 8 = 32
 ## A script or single tools
 
 - `run_script` for more than about three features, anything that repeats, and for `loft`, `circularPattern`, `linearPattern` and `mirror`, which have no single tool. All or nothing: a failing line changes nothing and is told back with its number. Correct it and run the whole script again.
-- Its words are in the tool's own input: `fabrilox.tools().find((t) => t.name === "run_script").inputSchema.properties.source.description`. Read it once before your first script.
+- Its words are in the tool's own input, in the description of `source`. Read the tool as section 2 of the skill shows for `hole`, with `run_script` in its place. Read it once before your first script.
 - Single tools for a few features, and for what a script does not have: text on the part, sheet metal, surfaces, colour, sketch editing, a hole or a sketch on a named face.
 
 A loft through four sections. Its sides are straight between them, with a crease at each:
@@ -47,8 +47,8 @@ A loft through four sections. Its sides are straight between them, with a crease
 await fabrilox.call("run_script", {
   name: "Lofted body",
   source: `
-const at = [[0, 60, 40], [30, 50, 34], [60, 36, 26], [90, 20, 16]];
-loft(at.map(([z, w, d]) => sketch("top", [centerRect([0, 0], w, d)], { offset: z })));
+const sizes = [[0, 60, 40], [30, 50, 34], [60, 36, 26], [90, 20, 16]];
+loft(sizes.map(([z, w, d]) => sketch("top", [centerRect([0, 0], w, d)], { offset: z })));
 `,
 });
 ```

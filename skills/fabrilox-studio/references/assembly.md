@@ -7,7 +7,7 @@ Name everything at the start: the assembly, and each part. The parts list, the d
 Work on one part at a time and finish each one, check included, before the next.
 
 1. `fabrilox.call("open_workspace", { to: "assembly" })`, wait for the tools, then `fabrilox.call("create_part", { name: "Base" })`. It opens the new, empty part in the Model.
-2. Build and check it there (see `model.md`).
+2. Build and check it there (see the page on one part).
 3. `fabrilox.call("open_workspace", { to: "assembly" })` puts it back.
 4. The same for the next part. The first part is grounded: it stays where it is, and the others are placed against it.
 

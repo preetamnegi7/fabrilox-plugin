@@ -23,7 +23,7 @@ await fabrilox.call("measure", { queries: [{ kind: "cylinders" }] });
 - The number of holes to report is the number of BOREs that stand at a hole's place. Compare it with the places the hole features hold. If the two differ, say so and find out which round it is before you report.
 - Name the others as what they are: "six Ø6.6 holes and one R3 inside fillet".
 
-**An assembly**: `check_assembly` for clashes and loose parts, `measure_assembly` for where each part stands, and for a mechanism the run (see `motion.md`).
+**An assembly**: `check_assembly` for clashes and loose parts, `measure_assembly` for where each part stands, and for a mechanism the run (see the page on how it moves).
 
 **A drawing**: its review from `describe_document`, and one look at the sheet.
 
